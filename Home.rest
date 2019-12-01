@@ -1,0 +1,9 @@
+Welcome to the ``antmicro/litex-conda-packages`` wiki!
+
+Branches:
+
+* ``osx-building``: all packages that are currently building for macOS
+* ``osx-minimal``: one building package for macOS, to be forked with consecutive packages to be enabled
+* ``linux+meta``: some naming changes to main README + test how things build for us on Linux
+
+The initial approach involved GCB, which was successfully integrated (example to be pushed to a branch here). However, since GCB does not support macOS builds, a request was made to fall back to a Travis CI approach, since Travis started offering macOS builds.
